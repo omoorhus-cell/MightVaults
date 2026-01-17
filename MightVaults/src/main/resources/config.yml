@@ -1,0 +1,37 @@
+# MightVaults Configuration
+
+database:
+  # Database file location (relative to plugin folder)
+  file: "vaults.db"
+  # Connection pool settings
+  pool:
+    maximum-pool-size: 10
+    minimum-idle: 2
+    connection-timeout: 30000
+    idle-timeout: 600000
+    max-lifetime: 1800000
+
+gui:
+  # GUI titles
+  title: "&9Private Vault - Page {page}"
+
+vault:
+  max-pages: 100
+
+messages:
+  # Player messages
+  vault-opened: "&9Vault opened successfully!"
+  vault-saved: "&9Vault saved successfully!"
+  no-permission: "&cYou don't have permission to use this command!"
+  invalid-page: "&cInvalid page number!"
+  player-not-found: "&cPlayer not found!"
+  database-error: "&cDatabase error occurred. Please contact an administrator."
+  no-vault-permission: "&cYou don't have permission to open that vault!"
+  vault-already-open: "&cThat vault is already open (close it first)."
+
+  # Admin messages
+  config-reloaded: "&9Configuration reloaded successfully!"
+  vault-cleared: "&9Vault cleared for player {player}!"
+  # Admin messages for opening other players' vaults
+  vault-opened-other: "&aOpened vault of player {player} successfully!"
+  vault-info: "&9Player: {player}, Vault Size: {size} slots, Items: {items}"

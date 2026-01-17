@@ -1,0 +1,27 @@
+name: MightVaults
+version: '1.0.0'
+main: org.tekkabyte.mightVaults.MightVaults
+api-version: '1.21'
+
+commands:
+  vault:
+    description: Open your private vault
+    usage: /vault [page]
+    aliases: [ v, pv, privatevault, mightvault ]
+  vaultadmin:
+    description: Admin commands for private vaults
+    usage: /vaultadmin <reload|info|clear> [player]
+    aliases: [ va, pvadmin ]
+    permission: mightvaults.admin
+  openvault:
+    description: Admin command to open another player's vault
+    usage: /openvault <player> [page]
+    aliases: [ adminview, viewvault ]
+
+permissions:
+  mightvaults.use:
+    description: Allows players to use their private vault
+    default: true
+  mightvaults.admin:
+    description: Allows access to admin commands
+    default: op
